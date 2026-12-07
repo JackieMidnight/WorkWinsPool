@@ -26,13 +26,13 @@ window.NFL = {
     '/WAS NYG 24 21,NE DET 10 35,KC ATL 35 13,HOU CLE 24 27,MIN GB 30 10,JAX TEN 40 23,MIA IND 22 24,CAR NO 20 17,BUF NYJ 31 12,SEA LV 21 13,LAR ARI 34 6,SF DAL 46 40,PIT CIN 18 38,LAC BAL 23 20' +
     '/IND HOU 3 26,MIA BUF 9 26,NO CHI 13 21,TEN DAL 30 51,TB DET 21 31,ARI KC 7 34,PIT PHI 16 19,BAL CAR 33 35,NYJ LAC 27 24,LV DEN 24 38,JAX NYG 18 23,MIN SF 10 35,CIN WAS 20 22' +
     '/GB LAR 13 26,CHI DET 39 35,PHI DAL 39 38,KC BUF 10 13,DEN PIT 5 27,NO CIN 9 19,NYG IND 34 30,NYJ MIA 23 12,ATL MIN 14 28,TEN JAX 20 37,BAL HOU 23 26,NE LAC 35 10,WAS ARI 27 17,SEA SF 17 20,LV CLE 16 13,CAR TB 38 20' +
-    '/KC LAR 17 10,DET ATL 20 12,JAX CHI 9 27,CIN CLE 10 27,WAS TEN 20 27,GB NO 33 20,SF NYG 33 23,LAC TB 12 20,MIA DEN 10 41,PHI ARI 38 39,CAR MIN 17 30,BUF NE 24 26',
+    '/KC LAR 17 10,DET ATL 20 12,JAX CHI 9 27,CIN CLE 10 27,WAS TEN 20 27,GB NO 33 20,SF NYG 33 23,LAC TB 12 20,MIA DEN 10 41,PHI ARI 38 39,CAR MIN 17 30,BUF NE 24 26,HOU PIT 10 13',
 
   // Games of an in-progress week that haven't finished: [day and time, away, home].
   // When the week is over, add its last games to RESULTS and empty its PENDING entry.
   // Week 12 is complete. Week 13 is in progress and its remaining games are listed in PENDING.
   PENDING: {
-    13: [['Sun 8:20', 'HOU', 'PIT'], ['Mon 8:15', 'DAL', 'SEA']]
+    13: [['Mon 8:15', 'DAL', 'SEA']]
   },
 
   // Each week's games: [day and time ET, away, home]. Next week's feeds the previews and the rooting guide;
