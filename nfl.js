@@ -28,12 +28,19 @@ window.NFL = {
     '/GB LAR 13 26,CHI DET 39 35,PHI DAL 39 38,KC BUF 10 13,DEN PIT 5 27,NO CIN 9 19,NYG IND 34 30,NYJ MIA 23 12,ATL MIN 14 28,TEN JAX 20 37,BAL HOU 23 26,NE LAC 35 10,WAS ARI 27 17,SEA SF 17 20,LV CLE 16 13,CAR TB 38 20' +
     '/KC LAR 17 10,DET ATL 20 12,JAX CHI 9 27,CIN CLE 10 27,WAS TEN 20 27,GB NO 33 20,SF NYG 33 23,LAC TB 12 20,MIA DEN 10 41,PHI ARI 38 39,CAR MIN 17 30,BUF NE 24 26,HOU PIT 10 13,DAL SEA 10 36' +
     '/MIN NE 10 9,KC CIN 20 30,ATL CLE 13 27,TEN DET 24 31,CHI MIA 29 23,DEN NYJ 24 22,IND PHI 27 0,HOU WAS 19 22,NO CAR 35 52,TB BAL 33 32,LAC LV 41 18,LAR SF 12 27,NYG SEA 10 38,BUF GB 40 37,PIT JAX 9 27' +
-    '/SF LAC 31 21,SEA PHI 25 17,CHI BUF 28 34,MIA GB 7 28,IND TEN 14 20,CLE NYG 13 21,BAL PIT 13 13,NO TB 32 20,ATL WAS 22 21,CIN CAR 20 45,JAX HOU 16 10,NYJ ARI 35 14,DEN LV 31 30,DAL LAR 23 30,DET MIN 27 24,NE KC 23 20',
+    '/SF LAC 31 21,SEA PHI 25 17,CHI BUF 28 34,MIA GB 7 28,IND TEN 14 20,CLE NYG 13 21,BAL PIT 13 13,NO TB 32 20,ATL WAS 22 21,CIN CAR 20 45,JAX HOU 16 10,NYJ ARI 35 14,DEN LV 31 30,DAL LAR 23 30,DET MIN 27 24,NE KC 23 20' +
+    '/HOU PHI 17 13',
 
   // Games of an in-progress week that haven't finished: [day and time, away, home].
   // When the week is over, add its last games to RESULTS and empty its PENDING entry.
-  // Week 15 is complete. Week 16 has not started.
-  PENDING: {},
+  // Week 16 is in progress.
+  PENDING: {
+    16: [['Fri 1:00', 'GB', 'CHI'], ['Fri 4:30', 'BUF', 'DEN'], ['Fri 8:15', 'LAR', 'SEA'],
+      ['Sat 4:30', 'CIN', 'IND'], ['Sat 8:00', 'WAS', 'MIN'], ['Sun 1:00', 'TB', 'ATL'],
+      ['Sun 1:00', 'LAC', 'MIA'], ['Sun 1:00', 'ARI', 'NO'], ['Sun 1:00', 'NE', 'NYJ'],
+      ['Sun 1:00', 'CAR', 'PIT'], ['Sun 1:00', 'CLE', 'BAL'], ['Sun 4:05', 'TEN', 'LV'],
+      ['Sun 4:25', 'SF', 'KC'], ['Sun 8:20', 'JAX', 'DAL'], ['Mon 8:15', 'NYG', 'DET']]
+  },
 
   // Each week's games: [day and time ET, away, home]. Next week's feeds the previews and the rooting guide;
   // past weeks' give the write-ups their game days.
