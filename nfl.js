@@ -29,17 +29,13 @@ window.NFL = {
     '/KC LAR 17 10,DET ATL 20 12,JAX CHI 9 27,CIN CLE 10 27,WAS TEN 20 27,GB NO 33 20,SF NYG 33 23,LAC TB 12 20,MIA DEN 10 41,PHI ARI 38 39,CAR MIN 17 30,BUF NE 24 26,HOU PIT 10 13,DAL SEA 10 36' +
     '/MIN NE 10 9,KC CIN 20 30,ATL CLE 13 27,TEN DET 24 31,CHI MIA 29 23,DEN NYJ 24 22,IND PHI 27 0,HOU WAS 19 22,NO CAR 35 52,TB BAL 33 32,LAC LV 41 18,LAR SF 12 27,NYG SEA 10 38,BUF GB 40 37,PIT JAX 9 27' +
     '/SF LAC 31 21,SEA PHI 25 17,CHI BUF 28 34,MIA GB 7 28,IND TEN 14 20,CLE NYG 13 21,BAL PIT 13 13,NO TB 32 20,ATL WAS 22 21,CIN CAR 20 45,JAX HOU 16 10,NYJ ARI 35 14,DEN LV 31 30,DAL LAR 23 30,DET MIN 27 24,NE KC 23 20' +
-    '/HOU PHI 17 13',
+    '/HOU PHI 17 13,GB CHI 19 21,BUF DEN 24 20,LAR SEA 13 20,CIN IND 41 23,WAS MIN 17 10,TB ATL 26 9,LAC MIA 22 20,ARI NO 16 41,NE NYJ 0 34,CAR PIT 16 6,CLE BAL 20 23,TEN LV 10 16,SF KC 9 20,JAX DAL 30 24',
 
   // Games of an in-progress week that haven't finished: [day and time, away, home].
   // When the week is over, add its last games to RESULTS and empty its PENDING entry.
   // Week 16 is in progress.
   PENDING: {
-    16: [['Fri 1:00', 'GB', 'CHI'], ['Fri 4:30', 'BUF', 'DEN'], ['Fri 8:15', 'LAR', 'SEA'],
-      ['Sat 4:30', 'CIN', 'IND'], ['Sat 8:00', 'WAS', 'MIN'], ['Sun 1:00', 'TB', 'ATL'],
-      ['Sun 1:00', 'LAC', 'MIA'], ['Sun 1:00', 'ARI', 'NO'], ['Sun 1:00', 'NE', 'NYJ'],
-      ['Sun 1:00', 'CAR', 'PIT'], ['Sun 1:00', 'CLE', 'BAL'], ['Sun 4:05', 'TEN', 'LV'],
-      ['Sun 4:25', 'SF', 'KC'], ['Sun 8:20', 'JAX', 'DAL'], ['Mon 8:15', 'NYG', 'DET']]
+    16: [['Mon 8:15', 'NYG', 'DET']]
   },
 
   // Each week's games: [day and time ET, away, home]. Next week's feeds the previews and the rooting guide;
